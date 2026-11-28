@@ -16,7 +16,7 @@ public class Main {
 
         double saldo = 0 ;
 
-        ContaBanco conta = new ContaBanco(numero, agencia, nomeCliente, saldo);
+        ContaTerminal conta = new ContaTerminal(numero, agencia, nomeCliente, saldo);
         System.out.println(conta.gerarMensagemBoasVindas());
 
     }
